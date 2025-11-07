@@ -83,12 +83,7 @@ class User:
         book.display_info()
         
     
-        
-
-  
-
-
-
+    
 book1 = Book(101, "1984", "George Orwell")
 book2 = Book(102, "To Kill a Mockingbird", "Harper Lee")
 book3 = Book(103, "1984", "George Orwell")
